@@ -316,6 +316,13 @@ section h2 { font-size: var(--step-h2); font-weight: 600; letter-spacing: -0.02e
 
 .form-privacy { color: var(--text-muted); font-size: 0.75rem; margin-top: 2rem; }
 
+/* --- Privacy page --- */
+.legal-body { max-width: 42rem; }
+.legal-body p { color: var(--text-muted); }
+.legal-body p + p { margin-top: 1rem; }
+.legal-body .legal-lead { color: var(--text); font-size: 1.15rem; margin-bottom: 1rem; }
+.legal-body h3 { font-size: 1.1rem; font-weight: 600; margin: 2.5rem 0 0.75rem; }
+
 /* --- Footer --- */
 footer { border-top: 1px solid var(--border); padding-block: 1.5rem; margin-top: var(--space-section); }
 .footer-inner { display: flex; justify-content: space-between; color: var(--text-muted); }
