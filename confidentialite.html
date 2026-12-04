@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Confidentialité — Onja</title>
+	<meta name="description" content="Politique de confidentialité concernant les données transmises via le formulaire de contact, leur traitement, leur conservation et vos droits.">
+	<link rel="preload" href="assets/fonts/SpaceGrotesk/SpaceGrotesk[wght].woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="icon" type="image/svg+xml" href="assets/icons/fox_origami.svg">
+</head>
+<body>
+
+	<nav>
+		<div class="container nav-inner">
+			<a href="index.html" class="logo mono">Onja.</a>
+			<ul class="nav-links">
+				<li><a href="index.html">← Retour au site</a></li>
+			</ul>
+			<button class="theme-toggle mono" id="themeToggle" aria-label="Changer de thème">dark</button>
+		</div>
+	</nav>
+
+	<main id="top">
+		<section class="legal">
+			<div class="container">
+				<p class="section-label mono">Confidentialité</p>
+				<h2>Vos données,<br>en bref.</h2>
+
+				<div class="legal-body">
+					<section lang="fr" aria-labelledby="privacy-fr">
+						<p class="legal-lead">
+							<strong>[Votre nom]</strong> (indépendant) — portfolio : [URL de votre site].
+							Contact : [votre-adresse]@proton.me.
+						</p>
+						<p>Dernière mise à jour : [date].</p>
+						<h3 id="privacy-fr">Version française</h3>
+
+						<h3>1. Qui traite vos données ?</h3>
+						<p>
+							Ce site est le portfolio de [Votre nom], indépendant exerçant sous le statut
+							[statut juridique / nom commercial, numéro SIREN/SIRET le cas échéant], établi à
+							[ville, pays]. Je suis responsable du traitement des informations transmises via
+							le formulaire de contact au sens du RGPD. Pour toute question relative à vos
+							données, vous pouvez m'écrire à
+							<a href="mailto:[votre-adresse]@proton.me">[votre-adresse]@proton.me</a>.
+						</p>
+
+						<h3>2. Quelles données sont collectées ?</h3>
+						<p>Le formulaire collecte les informations nécessaires au traitement de votre demande :</p>
+						<ul>
+							<li><strong>Nom</strong> — pour vous identifier et personnaliser ma réponse ;</li>
+							<li><strong>Adresse e-mail</strong> — pour répondre à votre demande ;</li>
+							<li><strong>Sujet et message</strong> — le contenu de votre demande.</li>
+						</ul>
+						<p>
+							Cette page n'utilise ni traceur tiers ni mesure d'audience publicitaire et ne dépose
+							pas de cookie de suivi. Lors de l'envoi, l'adresse IP de votre appareil est traitée
+							par le prestataire technique du formulaire à des fins de protection contre le spam.
+							Elle est immédiatement transformée par hachage à clé (HMAC-SHA-256) : l'adresse IP
+							brute n'est pas conservée sur disque. La valeur hachée reste une donnée personnelle
+							pseudonymisée et protégée comme telle.
+						</p>
+						<p>
+							Le choix du thème clair ou sombre est enregistré dans le stockage local de votre
+							navigateur. Cette préférence reste sur votre appareil et n'est pas transmise.
+						</p>
+
+						<h3>3. Pourquoi et sur quelle base légale ?</h3>
+						<ul>
+							<li>Répondre à une demande de contact ou de devis — mesures précontractuelles (art. 6 §1 b du RGPD) ou intérêt légitime (art. 6 §1 f), selon le contexte ;</li>
+							<li>Protéger le formulaire contre le spam — intérêt légitime (art. 6 §1 f du RGPD) ;</li>
+							<li>Conserver les échanges si une collaboration suit — exécution du contrat ou intérêt légitime ; les obligations légales, notamment comptables, peuvent également s'appliquer (art. 6 §1 c du RGPD).</li>
+						</ul>
+						<p>
+							Vos données ne sont ni vendues, ni utilisées à des fins de prospection, ni transmises
+							à des fins publicitaires.
+						</p>
+
+						<h3>4. Comment les données circulent-elles et où sont-elles hébergées ?</h3>
+						<p>
+							Le formulaire est traité par <a href="https://formward.eu" rel="noopener noreferrer">Formward</a>
+							(EGF, Suède), un service européen de gestion de formulaires agissant comme sous-traitant
+							au sens de l'article 28 du RGPD. Formward publie un accord de traitement des données.
+						</p>
+						<ol>
+							<li>Votre navigateur envoie directement le formulaire à Formward ; aucune donnée ne transite par un tiers publicitaire ;</li>
+							<li>Le formulaire applique des mesures anti-spam (champ honeypot, limitation du débit et hachage de l'adresse IP). Le captcha optionnel Cloudflare Turnstile, s'il était activé, serait le seul point de contact hors UE et ne recevrait pas le contenu des soumissions ;</li>
+							<li>Les soumissions sont stockées temporairement dans une base PostgreSQL hébergée en Suède par Hostup AB ;</li>
+							<li>Une notification contenant le message est acheminée par e-mail via Mailjet/Sinch, depuis la France, vers ma boîte professionnelle.</li>
+						</ol>
+
+						<h3>5. Destinations et durées de conservation</h3>
+						<ul>
+							<li>
+								<strong>Boîte mail :</strong> les messages arrivent dans ma boîte Proton Mail
+								(<a href="mailto:[votre-adresse]@proton.me">[votre-adresse]@proton.me</a>).
+								Proton AG est établie en Suisse, pays reconnu par une décision d'adéquation de
+								la Commission européenne. Les messages sont conservés 12 mois, puis supprimés,
+								sauf nécessité liée à un projet en cours ou à une obligation légale.
+							</li>
+							<li>
+								<strong>Tableau de bord Formward :</strong> les soumissions sont conservées
+								[durée configurée, par exemple 30 jours], puis supprimées automatiquement.
+								Les sauvegardes chiffrées peuvent les conserver jusqu'à environ 30 jours
+								supplémentaires, le temps de leur rotation.
+							</li>
+							<li>
+								<strong>En cas de collaboration :</strong> vos coordonnées peuvent figurer dans
+								mes outils de travail (devis, factures) pendant les durées prévues par la
+								réglementation applicable, par exemple 10 ans pour les pièces comptables en France.
+							</li>
+						</ul>
+
+						<h3>6. Vos droits</h3>
+						<p>
+							Vous disposez des droits d'accès, de rectification, d'effacement, de limitation,
+							d'opposition et de portabilité prévus par le RGPD. Pour les exercer, écrivez à
+							<a href="mailto:[votre-adresse]@proton.me">[votre-adresse]@proton.me</a>.
+							Je répondrai dans un délai maximal d'un mois (art. 12 §3 du RGPD).
+						</p>
+						<p>
+							Si vous estimez que vos droits ne sont pas respectés, vous pouvez déposer une
+							réclamation auprès de la <a href="https://www.cnil.fr" rel="noopener noreferrer">CNIL</a>
+							ou de l'autorité de protection des données de votre pays de résidence.
+						</p>
+
+						<h3>7. Sécurité</h3>
+						<ul>
+							<li>Les échanges sont chiffrés en TLS ;</li>
+							<li>Les données sont stockées et traitées dans l'UE/EEE (Suède, France), puis en Suisse (Proton) ;</li>
+							<li>Les adresses IP des expéditeurs ne sont jamais stockées en clair ;</li>
+							<li>L'accès aux messages reçus est limité à moi seul ;</li>
+							<li>Les e-mails sont chiffrés côté serveur par le fournisseur de messagerie.</li>
+						</ul>
+
+						<h3>8. Sous-traitants et liens utiles</h3>
+						<ul>
+							<li>Formward (EGF) — traitement et filtrage du formulaire, stockage temporaire et notifications : Suède / UE ;</li>
+							<li>Hostup AB — hébergement applicatif et base de données : Suède ;</li>
+							<li>Mailjet (Sinch) — acheminement des e-mails de notification : France ;</li>
+							<li>Proton AG — boîte de réception (chiffrement zéro accès) : Suisse.</li>
+						</ul>
+						<p>Références officielles :</p>
+						<ul>
+							<li><a href="https://formward.eu/privacy" rel="noopener noreferrer">Confidentialité Formward</a></li>
+							<li><a href="https://formward.eu/trust" rel="noopener noreferrer">Centre de confiance Formward</a></li>
+							<li><a href="https://formward.eu/dpa" rel="noopener noreferrer">Accord de traitement des données Formward</a></li>
+							<li><a href="https://proton.me/trust" rel="noopener noreferrer">Confiance et sécurité Proton</a></li>
+						</ul>
+					</section>
+
+					<section lang="en" aria-labelledby="privacy-en">
+						<p class="legal-lead">
+							<strong>[Your Name]</strong> (freelance) — portfolio:
+							[your site URL]. Contact: [your-address]@proton.me.
+						</p>
+						<p>Last updated: [date].</p>
+						<h3 id="privacy-en">English version</h3>
+
+						<h3>1. Who processes your data?</h3>
+						<p>
+							This site is the portfolio of [Your Name], a freelance professional operating as
+							[your legal status / trade name, registration number if applicable], based in
+							[city, country]. I am the data controller for information submitted through the
+							contact form under the GDPR. For questions about your data, contact me at
+							<a href="mailto:[your-address]@proton.me">[your-address]@proton.me</a>.
+						</p>
+
+						<h3>2. What data is collected?</h3>
+						<p>The form collects the information needed to handle your enquiry:</p>
+						<ul>
+							<li><strong>Name</strong> — to identify you and address my reply;</li>
+							<li><strong>Email address</strong> — to respond to your enquiry;</li>
+							<li><strong>Subject and message</strong> — the content of your enquiry.</li>
+						</ul>
+						<p>
+							This page uses no third-party tracking or advertising analytics and sets no tracking
+							cookies. When you submit the form, your device's IP address is processed by the
+							form provider solely for spam protection. It is immediately transformed using a
+							keyed hash (HMAC-SHA-256); the raw IP address is never written to disk. The hashed
+							value remains pseudonymised personal data and is protected as such.
+						</p>
+						<p>
+							Your light or dark theme preference is stored in your browser's local storage.
+							It stays on your device and is not transmitted.
+						</p>
+
+						<h3>3. Why is the data processed, and on what legal basis?</h3>
+						<ul>
+							<li>Responding to a contact or quote request — pre-contractual measures (Art. 6(1)(b) GDPR) or legitimate interests (Art. 6(1)(f)), depending on the context;</li>
+							<li>Protecting the form against spam — legitimate interests (Art. 6(1)(f) GDPR);</li>
+							<li>Keeping correspondence if a project follows — contract performance or legitimate interests; legal obligations, including accounting requirements, may also apply (Art. 6(1)(c) GDPR).</li>
+						</ul>
+						<p>
+							Your data is never sold, used for marketing, or shared for advertising.
+						</p>
+
+						<h3>4. How does the data flow, and where is it hosted?</h3>
+						<p>
+							The contact form is processed by <a href="https://formward.eu" rel="noopener noreferrer">Formward</a>
+							(EGF, Sweden), a European form-backend service acting as my data processor under
+							Article 28 GDPR. Formward publishes a Data Processing Agreement.
+						</p>
+						<ol>
+							<li>Your browser sends the form directly to Formward; no data passes through an advertising third party;</li>
+							<li>Spam protection uses a honeypot field, rate limiting and IP hashing. Optional Cloudflare Turnstile, if enabled, would be the only non-EU touchpoint and would not receive submission content;</li>
+							<li>Submissions are temporarily stored in a PostgreSQL database hosted in Sweden by Hostup AB;</li>
+							<li>An email notification containing your message is sent via Mailjet/Sinch from France to my professional mailbox.</li>
+						</ol>
+
+						<h3>5. Destinations and retention periods</h3>
+						<ul>
+							<li>
+								<strong>Mailbox:</strong> messages arrive in my Proton Mail inbox
+								(<a href="mailto:[your-address]@proton.me">[your-address]@proton.me</a>).
+								Proton AG is based in Switzerland, a country recognised by an EU adequacy
+								decision. Messages are kept for 12 months and then deleted, unless needed for
+								an ongoing project or legal obligation.
+							</li>
+							<li>
+								<strong>Formward dashboard:</strong> submissions are retained for [configured
+								retention period, e.g. 30 days], then automatically deleted. Encrypted backups
+								may retain them for up to approximately 30 additional days until rotation.
+							</li>
+							<li>
+								<strong>If we work together:</strong> your contact details may appear in my
+								working tools (quotes and invoices) for the periods required by applicable law,
+								for example 10 years for accounting records in France.
+							</li>
+						</ul>
+
+						<h3>6. Your rights</h3>
+						<p>
+							Under the GDPR, you have the rights of access, rectification, erasure, restriction,
+							objection and portability. To exercise them, write to
+							<a href="mailto:[your-address]@proton.me">[your-address]@proton.me</a>.
+							I will reply within one month at the latest (Art. 12(3) GDPR).
+						</p>
+						<p>
+							If you believe your rights have not been respected, you can lodge a complaint with
+							the <a href="https://www.cnil.fr" rel="noopener noreferrer">CNIL</a> or the data
+							protection authority in your country of residence.
+						</p>
+
+						<h3>7. Security</h3>
+						<ul>
+							<li>Connections are encrypted in transit using TLS;</li>
+							<li>Data is stored and processed in the EU/EEA (Sweden, France), then in Switzerland (Proton);</li>
+							<li>Submitters' IP addresses are never stored in raw form;</li>
+							<li>Access to received messages is restricted to me;</li>
+							<li>Emails are encrypted on the mailbox provider's servers.</li>
+						</ul>
+
+						<h3>8. Processors and useful links</h3>
+						<ul>
+							<li>Formward (EGF) — form processing and filtering, temporary storage and notifications: Sweden / EU;</li>
+							<li>Hostup AB — application hosting and database: Sweden;</li>
+							<li>Mailjet (Sinch) — notification email delivery: France;</li>
+							<li>Proton AG — receiving mailbox (zero-access encryption): Switzerland.</li>
+						</ul>
+						<p>Official references:</p>
+						<ul>
+							<li><a href="https://formward.eu/privacy" rel="noopener noreferrer">Formward privacy policy</a></li>
+							<li><a href="https://formward.eu/trust" rel="noopener noreferrer">Formward trust center</a></li>
+							<li><a href="https://formward.eu/dpa" rel="noopener noreferrer">Formward Data Processing Agreement</a></li>
+							<li><a href="https://proton.me/trust" rel="noopener noreferrer">Proton trust and security</a></li>
+						</ul>
+					</section>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="container footer-inner mono">
+			<span>© <span id="year"></span> Onja</span>
+			<a href="index.html">Retour au site ↑</a>
+		</div>
+	</footer>
+
+	<script src="js/main.js" defer></script>
+</body>
+</html>
