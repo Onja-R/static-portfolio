@@ -63,7 +63,7 @@ Leurs déclarations `@font-face` et les familles de polices utilisées par le si
 
 1. Cloner le dépôt :
 ```bash
-git clone https://github.com/Onja-R/Static-Portfolio.git
+git clone https://github.com/Onja-R/static-portfolio.git
 ```
 
 2. Ouvrir `index.html` dans un navigateur
@@ -75,7 +75,7 @@ git clone https://github.com/Onja-R/Static-Portfolio.git
 3. Branch : main + /root
 4. Sauvegarder
 
-Le site sera accessible à l'adresse : `https://onja-r.github.io/Static-Portfolio/`
+Le site sera accessible à l'adresse : `https://onja-r.github.io/static-portfolio/`
 
 ## Personnalisation
 
