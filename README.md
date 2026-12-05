@@ -1,111 +1,101 @@
-# Portfolio Data Architect SAP
+# Portfolio — Onja
 
-Site web portfolio professionnel pour consultant SAP, spécialisé en BW/4HANA et solutions d'analytique.
+Portfolio statique francophone d'Onja, Data Architect spécialisé SAP BW/4HANA et Microsoft Fabric.
 
-## Description
+Le site présente le parcours professionnel, les compétences, les missions réalisées et un formulaire de contact.
 
-Portfolio statique développé en HTML5, CSS3 et JavaScript vanilla. Design moderne avec thème sombre, navigation responsive, curseur personnalisé et animations au défilement.
+## Aperçu
 
-## Sections
+- Page unique avec navigation vers les sections À propos, Compétences, Projets et Contact
+- Design responsive avec thèmes clair et sombre
+- Curseur personnalisé sur les appareils compatibles
+- Effets GSAP et ScrollTrigger sur les projets
+- Polices hébergées localement
+- Formulaire de contact avec protection anti-spam Formward/Cap
+- Page dédiée à la confidentialité
 
-- **Accueil** : Présentation minimaliste
-- **Projets** : Missions et réalisations SAP, présentées avec des panneaux animés
-- **Compétences** : Technologies et expertises
-- **Contact** : Formulaire de contact (intégration Formward)
-
-## Technologies utilisées
+## Technologies
 
 - HTML5
-- CSS3 (Variables CSS, Grid, Flexbox)
+- CSS3 : variables CSS, Grid et Flexbox
 - JavaScript vanilla
-- GSAP et ScrollTrigger pour les animations et panneaux au défilement
-- Formward pour le formulaire de contact
-- Polices WOFF2 hébergées localement
+- GSAP et ScrollTrigger
+- Formward pour l'envoi du formulaire
+- Cap pour la vérification anti-bot
 
-Les scripts JavaScript sont séparés selon leur responsabilité :
+## Structure
 
-- `js/main.js` : thème, année du pied de page, formulaire de contact et curseur personnalisé
-- `js/gsap.js` : animations GSAP et comportements ScrollTrigger
-
-## Polices
-
-Les polices sont chargées depuis `assets/fonts/`, sans requête vers Google Fonts :
-
-- Space Grotesk : `assets/fonts/SpaceGrotesk/SpaceGrotesk[wght].woff2`
-- Inter : `assets/fonts/Inter/InterVariable.woff2`
-- Space Mono : `assets/fonts/SpaceMono/SpaceMono[wght].woff2`
-
-Leurs déclarations `@font-face` et les familles de polices utilisées par le site sont définies dans `css/style.css`.
-
-## Structure du projet
-
-```
-/
+```text
+.
 ├── index.html
-├── projets.html
-├── competences.html
-├── contact.html
+├── confidentialite.html
 ├── assets/
-│   └── fonts/
-│       ├── IBMPlexMono/
-│       ├── Inter/
-│       └── SpaceGrotesk/
+│   ├── fonts/
+│   └── icons/
 ├── css/
 │   └── style.css
 ├── js/
 │   ├── main.js
-│   └── gsap.js
-├── images/
+│   ├── typewriter.js
+│   ├── gsap.js
+│   ├── gsap.min.js
+│   ├── ScrollTrigger.min.js
+│   ├── cap-config.js
+│   └── cap/
 └── README.md
 ```
 
-## Installation locale
+## Scripts JavaScript
 
-1. Cloner le dépôt :
+- `js/main.js` : thème, année du pied de page, formulaire de contact et curseur personnalisé
+- `js/typewriter.js` : chargement du script d'effets de saisie
+- `js/gsap.js` : animations des projets au défilement
+- `js/cap-config.js` : configuration locale des fichiers nécessaires à la vérification Cap
+
+## Aperçu local
+
+Le projet ne nécessite ni compilation ni gestionnaire de dépendances.
+
+Ouvrir directement `index.html` dans un navigateur, ou servir le dossier avec un serveur local :
+
 ```bash
-git clone https://github.com/Onja-R/static-portfolio.git
+python3 -m http.server 8000
 ```
 
-2. Ouvrir `index.html` dans un navigateur
+Puis ouvrir <http://localhost:8000/>.
 
-## Déploiement sur GitHub Pages
+## Configuration du contenu
 
-1. Aller dans Settings > Pages
-2. Source : Deploy from a branch
-3. Branch : main + /root
-4. Sauvegarder
+Les informations principales sont définies dans `index.html` :
 
-Le site sera accessible à l'adresse : `https://onja-r.github.io/static-portfolio/`
+- parcours professionnel dans la section **À propos**
+- technologies dans la section **Compétences**
+- missions dans la section **Projets**
+- coordonnées et formulaire dans la section **Contact**
 
-## Personnalisation
+Le thème visuel peut être ajusté dans les variables CSS au début de `css/style.css`.
 
-### Modifier les informations personnelles
+## Formulaire de contact
 
-1. Modifier les informations personnelles dans `index.html`
-2. Mettre à jour les projets dans la section `03 / Projets`
-3. Ajuster les compétences dans la section `02 / À propos`
-4. Configurer le formulaire de contact avec votre propre endpoint Formward dans `js/main.js`
+Le formulaire utilise Formward et le widget Cap. Sa configuration se trouve dans :
 
-### Modifier les couleurs
+- `index.html` : champs, widget Cap et endpoint de soumission
+- `js/main.js` : requête `POST` et gestion des états du formulaire
+- `js/cap-config.js` : ressources locales utilisées par le widget
 
-Éditer les variables CSS dans `css/style.css` :
+Pour utiliser vos propres endpoints, remplacez les identifiants Formward et les adresses de contact présentes dans `index.html` et `js/main.js`.
 
-```css
-:root {
-    --bg-primary: #0a0e27;
-    --bg-secondary: #151935;
-    --text-primary: #e0e0e0;
-    --text-secondary: #a0a0a0;
-    --accent: #4a9eff;
-    --accent-hover: #6bb3ff;
-    --border: #2a2e45;
-}
-```
+## Déploiement
 
-## Licence
+Le site peut être publié avec GitHub Pages :
 
-Tous droits réservés © 2026
+1. Ouvrir **Settings > Pages** dans le dépôt GitHub.
+2. Choisir **Deploy from a branch**.
+3. Sélectionner la branche principale et le dossier `/ (root)`.
+4. Enregistrer.
 
-## Contact
+URL du dépôt : <https://github.com/Onja-R/Static-Portfolio>
 
-Pour toute question ou collaboration : [Formulaire de contact]
+## Confidentialité
+
+La page [`confidentialite.html`](confidentialite.html) décrit le traitement des données du formulaire et doit être complétée avec les informations personnelles, juridiques et la durée de conservation réellement utilisées.
