@@ -7,8 +7,8 @@
   const title = document.querySelector('.hero-title');
   if (!title || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const START_DELAY = 350; // ms before the first word
-  const WORD_DELAY = 200;  // ms between words (plus a little jitter)
+  const START_DELAY = 1000; // ms before the first word
+  const WORD_DELAY = 400;  // ms between words (plus a little jitter)
   const CARET_LINGER = 2500; // ms the caret keeps blinking once done
 
   // Group everything between whitespace / <br> into word spans. Inline elements
