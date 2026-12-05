@@ -39,6 +39,7 @@ if (form) form.addEventListener('submit', async (e) => {
       statusEl.textContent = 'Message envoyé.';
       statusEl.classList.add('ok');
       form.reset();
+      form.querySelector('cap-widget')?.reset?.();
     } else {
       throw new Error();
     }
@@ -63,7 +64,7 @@ if (form) form.addEventListener('submit', async (e) => {
   document.body.append(ring, dot);
   root.classList.add('has-custom-cursor');
 
-  const interactive = 'a, button, [role="button"], label, summary, select';
+  const interactive = 'a, button, [role="button"], label, summary, select, cap-widget';
   const textField = 'input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]), textarea';
 
   let mouseX = -100, mouseY = -100;

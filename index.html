@@ -267,6 +267,21 @@
 						<textarea name="message" rows="6" required></textarea>
 					</label>
 					<input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+					<cap-widget required
+						data-cap-api-endpoint="https://forms.formward.eu/cap/efd8bdb5-e7dd-49a5-a8f3-16bf5bed7db8/"
+						data-cap-troubleshooting-url="https://trycap.dev/guide/troubleshooting/instrumentation.html"
+						data-cap-i18n-initial-state="Je suis humain"
+						data-cap-i18n-verifying-label="Vérification…"
+						data-cap-i18n-solved-label="Vérifié"
+						data-cap-i18n-error-label="Erreur. Réessayez."
+						data-cap-i18n-required-label="Veuillez confirmer que vous êtes humain"
+						data-cap-i18n-troubleshooting-label="Dépannage"
+						data-cap-i18n-wasm-disabled="Activez WebAssembly pour une vérification plus rapide"
+						data-cap-i18n-group-aria-label="Vérification anti-robot"
+						data-cap-i18n-verify-aria-label="Cliquez pour vérifier que vous êtes humain"
+						data-cap-i18n-verifying-aria-label="Vérification en cours, veuillez patienter"
+						data-cap-i18n-verified-aria-label="Vérification réussie, vous pouvez envoyer le message"
+						data-cap-i18n-error-aria-label="Une erreur est survenue, veuillez réessayer"></cap-widget>
 					<button type="submit" class="btn-submit mono" id="submitBtn">Envoyer →</button>
 					<p class="form-status mono" id="formStatus" role="status"></p>
 				</form>
@@ -287,5 +302,7 @@
 	<script src="js/ScrollTrigger.min.js" defer></script>
 	<script src="js/gsap.js" defer></script>
 	<script src="js/main.js" defer></script>
+	<script src="js/cap-config.js"></script>
+	<script src="https://forms.formward.eu/cap/widget.js" async></script>
 </body>
 </html>

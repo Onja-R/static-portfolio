@@ -62,6 +62,16 @@
 							pseudonymisée et protégée comme telle.
 						</p>
 						<p>
+							Avant l'envoi, une vérification anti-robot (Cap, opérée par Formward) vous demande
+							de cocher « Je suis humain ». Votre navigateur effectue alors un petit calcul
+							(preuve de travail) et échange un jeton à usage unique avec Formward. Formward reçoit
+							à cette occasion l'adresse IP de votre appareil et peut recevoir des informations
+							techniques sur le navigateur (type, langue, taille d'écran), utilisées uniquement
+							pour distinguer un humain d'un robot. Cette vérification ne dépose aucun cookie et
+							ne vous suit pas d'un site à l'autre ; les fichiers nécessaires au calcul sont servis
+							par ce site, sans appel à un service tiers.
+						</p>
+						<p>
 							Le choix du thème clair ou sombre est enregistré dans le stockage local de votre
 							navigateur. Cette préférence reste sur votre appareil et n'est pas transmise.
 						</p>
@@ -85,7 +95,7 @@
 						</p>
 						<ol>
 							<li>Votre navigateur envoie directement le formulaire à Formward ; aucune donnée ne transite par un tiers publicitaire ;</li>
-							<li>Le formulaire applique des mesures anti-spam (champ honeypot, limitation du débit et hachage de l'adresse IP). Le captcha optionnel Cloudflare Turnstile, s'il était activé, serait le seul point de contact hors UE et ne recevrait pas le contenu des soumissions ;</li>
+							<li>Le formulaire applique des mesures anti-spam : vérification anti-robot Cap hébergée par Formward (sans cookie ni service tiers), champ honeypot, limitation du débit et hachage de l'adresse IP ;</li>
 							<li>Les soumissions sont stockées temporairement dans une base PostgreSQL hébergée en Suède par Hostup AB ;</li>
 							<li>Une notification contenant le message est acheminée par e-mail via Mailjet/Sinch, depuis la France, vers ma boîte professionnelle.</li>
 						</ol>

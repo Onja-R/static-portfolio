@@ -303,6 +303,26 @@ section h2 { font-size: var(--step-h2); font-weight: 600; letter-spacing: -0.02e
 }
 .hp { position: absolute; left: -9999px; }
 
+/* Cap captcha widget (Formward): theme it through its CSS custom properties,
+   which inherit into its shadow DOM and follow the light/dark switch. */
+cap-widget {
+  justify-self: start;
+  --cap-background: var(--bg);
+  --cap-border-color: var(--border);
+  --cap-border-radius: var(--radius);
+  --cap-color: var(--text);
+  --cap-font: var(--font-body);
+  --cap-checkbox-background: var(--bg-raised);
+  --cap-checkbox-border: 1px solid var(--text-muted);
+  --cap-checkbox-border-radius: 4px;
+  --cap-spinner-color: var(--accent);
+  --cap-spinner-background-color: var(--border);
+  --cap-focus-ring: var(--accent);
+  --cap-troubleshoot-color: var(--accent);
+  --cap-invalid-border-color: #e5484d;
+  --cap-invalid-ring-color: rgb(229 72 77 / 0.25);
+}
+
 .btn-submit {
   justify-self: start;
   background: var(--accent); color: var(--accent-contrast);
@@ -337,6 +357,11 @@ footer { border-top: 1px solid var(--border); padding-block: 1.5rem; margin-top:
 .has-custom-cursor * { cursor: none !important; }
 .has-custom-cursor input,
 .has-custom-cursor textarea { cursor: text !important; }
+/* The widget's shadow DOM is out of reach of the rule above; hide its own cursors. */
+.has-custom-cursor cap-widget::part(trigger),
+.has-custom-cursor cap-widget::part(checkbox),
+.has-custom-cursor cap-widget::part(label),
+.has-custom-cursor cap-widget::part(troubleshoot) { cursor: none !important; }
 
 .cursor-dot,
 .cursor-ring {
