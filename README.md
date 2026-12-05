@@ -1,6 +1,6 @@
 # Portfolio — Onja
 
-Portfolio statique francophone d'Onja, Data Architect spécialisé SAP BW/4HANA et Microsoft Fabric.
+Portfolio statique pout Data Architect spécialisé SAP BW/4HANA et Microsoft Fabric.
 
 Le site présente le parcours professionnel, les compétences, les missions réalisées et un formulaire de contact.
 
@@ -94,7 +94,7 @@ Le site peut être publié avec GitHub Pages :
 3. Sélectionner la branche principale et le dossier `/ (root)`.
 4. Enregistrer.
 
-URL du dépôt : <https://github.com/Onja-R/Static-Portfolio>
+URL du dépôt : <https://github.com/Onja-R/static-portfolio>
 
 ## Confidentialité
 
