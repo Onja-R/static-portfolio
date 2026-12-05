@@ -136,6 +136,22 @@ nav {
 .hero-intro { color: var(--text-muted); margin-bottom: 1.5rem; }
 .hero-title { font-size: var(--step-hero); font-weight: 600; letter-spacing: -0.02em; }
 .hero-title .accent { color: var(--accent); font-weight: 300; }
+
+/* Hero typewriter (js/typewriter.js): words keep their space while hidden. */
+.tw-word { opacity: 0; }
+.tw-word.is-typed { opacity: 1; }
+.tw-caret {
+  display: inline-block;
+  width: 0.06em; height: 0.85em;
+  margin-right: -0.06em; /* zero net width: the caret never pushes text around */
+  vertical-align: -0.05em;
+  background: var(--accent);
+  animation: tw-blink 1s steps(1) infinite;
+  transition: opacity 0.4s;
+}
+.tw-caret.is-typing { animation: none; } /* solid while typing, blinks when done */
+.tw-caret.is-done { opacity: 0; animation: none; }
+@keyframes tw-blink { 50% { opacity: 0; } }
 .hero-sub { max-width: 34rem; color: var(--text-muted); margin-top: 2rem; }
 .hero-meta { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 2.5rem; color: var(--text-muted); }
 .hero-meta a { text-decoration: none; }
