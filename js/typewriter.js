@@ -1,37 +1,48 @@
-// Hero title typewriter, one word at a time.
-// Loaded synchronously right after the <h1> so the words are hidden before the
-// first paint (no flash of the full title). Words are hidden with opacity, so they
-// keep their space (no layout shift) and screen readers still read the whole title.
+// Hero title typewriter, one letter at a time.
+// Loaded synchronously right after the <h1> so the letters are hidden before the
+// first paint (no flash of the full title). Letters keep their space, so there
+// is no layout shift, and screen readers still read the whole title.
 // Skipped when the user prefers reduced motion: the title shows as written.
 (() => {
   const title = document.querySelector('.hero-title');
   if (!title || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const START_DELAY = 1000; // ms before the first word
-  const WORD_DELAY = 400;  // ms between words (plus a little jitter)
+  const START_DELAY = 1000; // ms before the first letter
+  const LETTER_DELAY = 65; // ms between letters (plus a little jitter)
   const CARET_LINGER = 2500; // ms the caret keeps blinking once done
 
-  // Group everything between whitespace / <br> into word spans. Inline elements
-  // (the accent "+") stay attached to their word, so "data+" types as one word.
-  const words = [];
+  const letters = [];
   const frag = document.createDocumentFragment();
-  let word = null;
-  for (const node of [...title.childNodes]) {
-    if (node.nodeType === Node.TEXT_NODE) {
-      for (const part of node.textContent.split(/(\s+)/)) {
-        if (!part) continue;
-        if (/^\s+$/.test(part)) { frag.append(part); word = null; continue; }
-        if (!word) { word = document.createElement('span'); word.className = 'tw-word'; frag.append(word); words.push(word); }
-        word.append(part);
-      }
-    } else if (node.nodeName === 'BR') {
-      frag.append(node); word = null;
-    } else {
-      if (!word) { word = document.createElement('span'); word.className = 'tw-word'; frag.append(word); words.push(word); }
-      word.append(node);
+
+  const cleanText = (text) => {
+    if (/[\r\n\t]/.test(text)) {
+      text = text.replace(/^[\t\r\n ]+/, '').replace(/[\t\r\n ]+$/, '');
     }
-  }
-  if (!words.length) return;
+    return text;
+  };
+
+  const rebuild = (container, sourceNodes) => {
+    for (const node of [...sourceNodes]) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        for (const char of cleanText(node.textContent)) {
+          const letter = document.createElement('span');
+          letter.className = 'tw-char';
+          letter.textContent = char;
+          container.append(letter);
+          letters.push(letter);
+        }
+      } else if (node.nodeName === 'BR') {
+        container.append(document.createElement('br'));
+      } else {
+        const clone = node.cloneNode(false);
+        container.append(clone);
+        rebuild(clone, node.childNodes);
+      }
+    }
+  };
+
+  rebuild(frag, title.childNodes);
+  if (!letters.length) return;
   title.replaceChildren(frag);
 
   const caret = document.createElement('span');
@@ -41,13 +52,13 @@
 
   let i = 0;
   const typeNext = () => {
-    const w = words[i++];
-    w.classList.add('is-typed');
-    w.after(caret);
-    if (i < words.length) {
-      setTimeout(typeNext, WORD_DELAY + Math.random() * 80);
+    const letter = letters[i++];
+    letter.classList.add('is-typed');
+    letter.after(caret);
+    if (i < letters.length) {
+      setTimeout(typeNext, LETTER_DELAY + Math.random() * 35);
     } else {
-      caret.classList.remove('is-typing'); // start blinking
+      caret.classList.remove('is-typing');
       setTimeout(() => {
         caret.classList.add('is-done');
         caret.addEventListener('transitionend', () => caret.remove(), { once: true });

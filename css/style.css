@@ -137,9 +137,9 @@ nav {
 .hero-title { font-size: var(--step-hero); font-weight: 600; letter-spacing: -0.02em; }
 .hero-title .accent { color: var(--accent); font-weight: 300; }
 
-/* Hero typewriter (js/typewriter.js): words keep their space while hidden. */
-.tw-word { opacity: 0; }
-.tw-word.is-typed { opacity: 1; }
+/* Hero typewriter (js/typewriter.js): letters keep their space while hidden. */
+.tw-char { opacity: 0; }
+.tw-char.is-typed { opacity: 1; }
 .tw-caret {
   display: inline-block;
   width: 0.06em; height: 0.85em;
